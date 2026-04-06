@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>남민경</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f7f5f1;
+      color: #111;
+      font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 30px 0;
+    }
+
+    .logo {
+      font-size: 16px;
+      letter-spacing: 0.15em;
+    }
+
+    .main {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      width: 100%;
+    }
+
+    .text {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .text h1 {
+      font-size: 48px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .text p {
+      font-size: 18px;
+      color: #666;
+      max-width: 400px;
+    }
+
+    .image {
+      width: 100%;
+      height: 70vh;
+      background: #ddd;
+    }
+
+    @media (max-width: 900px) {
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .image {
+        height: 40vh;
+      }
+
+      .text h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="container">
+    <div class="logo">NAM MINKYEONG</div>
+  </header>
+
+  <main class="main">
+    <div class="container main-grid">
+
+      <div class="text">
+        <h1>남민경</h1>
+        <p>
+          사사롭지 않은 관계와 공간, 그리고 감각에 대한 작업
+        </p>
+      </div>
+
+      <div class="image"></div>
+
+    </div>
+  </main>
+
+</body>
+</html>
+
